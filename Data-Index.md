@@ -2,13 +2,13 @@
 ## HMDA Operations Data Landing Page
 
 ## Table of Contents
-- [Calendars and Timelines]
-- [Ancillary Datasets]
-- [Derivation Logic]
-- [Related Tools]
-- [Publication and Documentation]
-- [Filing Instruction Guides and Similar Resources]
-- [Rules and Implementation]
+- [Calendars and Timelines](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#calendars-and-timelines)
+- [Ancillary Datasets](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#ancillary-datasets)
+- [Derivation Logic](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#derivation-logic)
+- [Related Tools](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#related-tools)
+- [Publication and Documentation](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#publication-and-documentation)
+- [Filing Instruction Guides and Similar Resources](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#filing-instruction-guides-and-similar-resources)
+- [Rules and Implementation](https://github.com/cfpb/HMDA_Data_Science_Kit/wiki/Data-Index#rules-and-implementation)
 
 
 ### Calendars and Timelines
