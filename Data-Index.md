@@ -31,8 +31,6 @@
 	- [Race](https://github.com/cfpb/hmda-platform/wiki/Race-Categorization-2018)
 	- [Ethnicity](https://github.com/cfpb/hmda-platform/wiki/Ethnicity-Categorization-2018)
 	- [Sex](https://github.com/cfpb/hmda-platform/wiki/Sex-Categorization-2018)
-	- [Dwelling Type need wiki ref]()
-	- [Loan Product Type need wiki ref]()
 
 - Derived Demographic Fields 2017:
 	- [Race](https://github.com/cfpb/hmda-platform/wiki/Race-Categorization-2017)
