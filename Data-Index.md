@@ -66,6 +66,7 @@
 - [HMDA Data Historic Aggregate Reports Files, 1990-2014](https://catalog.archives.gov/search?q=*:*&f.parentNaId=2462357&f.level=fileUnit&sort=naIdSort%20asc)
 
 **Dataset Documentation**
+- [HMDA LAR Code Sheet 2018 Onward](https://s3.amazonaws.com/cfpb-hmda-public/prod/help/2018-public-LAR-code-sheet.pdf)
 - [HMDA Public Data Fields Definitions](https://ffiec.cfpb.gov/documentation/2019/lar-data-fields/)
 - [Derived Fields Documentation](https://ffiec.cfpb.gov/documentation/2019/derived-data-fields/)
 - [Modified LAR Documentation](https://ffiec.cfpb.gov/data-publication/documents#modified-lar)
